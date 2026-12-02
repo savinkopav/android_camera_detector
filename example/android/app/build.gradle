@@ -23,7 +23,7 @@ if (flutterVersionName == null) {
 
 android {
     namespace "com.savinkopav.android_camera_detector_example"
-    compileSdk 34
+    compileSdk 35
     ndkVersion flutter.ndkVersion
 
     compileOptions {
