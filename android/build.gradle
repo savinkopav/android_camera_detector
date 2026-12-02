@@ -15,7 +15,7 @@ android {
         namespace 'com.savinkopav.android_camera_detector'
     }
 
-    compileSdk 34
+    compileSdk 35
 
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_1_8
